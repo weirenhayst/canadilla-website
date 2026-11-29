@@ -1,0 +1,10 @@
+.raffle {
+  background-color: #FFC93C;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.raffle ul {
+  list-style: none;
+  padding: 0;
+}

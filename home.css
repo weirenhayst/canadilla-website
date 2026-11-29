@@ -1,0 +1,67 @@
+.hero {
+  padding: 50px 20px;
+  background-image: url("glass water.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.hero-inner {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.hero-text {
+  text-align: left;
+}
+
+.hero-icon {
+  border-radius: 12px;
+  height: 160px;
+  overflow: hidden;
+}
+
+.hero-icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.why {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 20px;
+  background-image: url("droplets-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.box {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px 24px;
+  text-align: center;
+  width: 240px;
+}
+.box .ti {
+  font-size: 28px;
+  color: #1E88E5;
+  display: block;
+  margin-bottom: 6px;
+}
+.box h3 {
+  margin: 0;
+}
+
+.box p {
+  margin: 4px 0 0 0;
+}

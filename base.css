@@ -18,7 +18,10 @@ body {
   font-size: 16px;
   line-height: 1.6;
   color: #1B2A3A;
-  background-color: #F4FAFF;
+  background-image: url("water-glass.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
 }
 
 h1, h2, h3 {
@@ -74,87 +77,9 @@ nav a:hover {
 }
 
 
-.hero {
-  padding: 50px 20px;
-  text-align: center;
-  background-color: #E3F1FC;
-}
-
-.hero h1 {
-  font-size: 32px;
-  margin-bottom: 10px;
-}
 
 
-.why {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-  padding: 30px 20px;
-  background-color: #0D2B6B;
-}
 
-.box {
-  background-color: white;
-  border-radius: 12px;
-  padding: 16px 24px;
-  text-align: center;
-  width: 240px;
-}
-
-.box h3 {
-  margin: 0;
-}
-
-.box p {
-  margin: 4px 0 0 0;
-}
-
-
-.section {
-  max-width: 600px;
-  margin: 0 auto;
-  padding: 40px 20px;
-}
-
-
-form {
-  background-color: white;
-  padding: 20px;
-  border-radius: 12px;
-}
-
-label {
-  display: block;
-  font-weight: bold;
-  margin-top: 12px;
-}
-
-input, select {
-  width: 100%;
-  padding: 10px;
-  margin-top: 4px;
-  border: 1px solid #1E88E5;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
-form .button {
-  margin-top: 20px;
-}
-
-
-.raffle {
-  background-color: #FFC93C;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-.raffle ul {
-  list-style: none;
-  padding: 0;
-}
 
 
 .small {
@@ -162,9 +87,10 @@ form .button {
   color: #4A5D70;
 }
 
-
 footer {
-  background-color: #0D2B6B;
+  background-image: linear-gradient(rgba(13, 43, 107, 0.75), rgba(13, 43, 107, 0.75)), url("droplets-bg.jpg");
+  background-size: cover;
+  background-position: center;
   color: white;
   text-align: center;
   padding: 20px;
