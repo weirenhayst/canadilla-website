@@ -1,6 +1,6 @@
 .hero {
   padding: 50px 20px;
-  background-image: url("glass water.jpg");
+  background-image: url("../picture/water-glass.jpg");
   background-size: cover;
   background-position: center;
 }
