@@ -26,7 +26,7 @@ body {
 
 h1, h2, h3 {
   font-family: "Poppins", Arial, sans-serif;
-  color: #0D2B6B;
+  color: #ffffff;
 }
 
 /* Header */
@@ -88,12 +88,19 @@ nav a:hover {
 }
 
 footer {
-  background-image: linear-gradient(rgba(13, 43, 107, 0.75), rgba(13, 43, 107, 0.75)), url("droplets-bg.jpg");
+  background-image: linear-gradient(rgba(13, 43, 107, 0.75), rgba(13, 43, 107, 0.75)), url("../pictures/droplets-bg.jpg");
   background-size: cover;
   background-position: center;
   color: white;
   text-align: center;
-  padding: 20px;
+  padding: 16px;
+  width: 700px;
+  height: 180px;
+  margin: 40px auto;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 footer p {

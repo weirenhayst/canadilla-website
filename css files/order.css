@@ -24,6 +24,9 @@
   color: white;
 }
 
+.order-form > p {
+  color: white;
+}
 .order-info h3 {
   color: white;
   margin: 0 0 12px;

@@ -5,9 +5,11 @@
   background-position: center;
 }
 .hero h1 {
-  font-size: 32px;
+  font-size: 44px;
+  font-weight: bold ;
   margin-bottom: 10px;
-}
+
+} 
 .hero-inner {
   max-width: 900px;
   margin: 0 auto;
@@ -20,7 +22,11 @@
 .hero-text {
   text-align: left;
 }
-
+.hero-text p {
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+}
 .hero-icon {
   border-radius: 12px;
   height: 160px;
