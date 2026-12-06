@@ -1,6 +1,6 @@
 # canadilla-website
 
-Aquabuddy page
+TubigKo page
 
 separate page with seprate css file for :
 -order

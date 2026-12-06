@@ -37,8 +37,15 @@ header {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
-
+.header-order-btn {
+  padding: 8px 18px;
+  font-size: 14px;
+  margin: 0;
+}
 .logo {
   margin: 0;
   color: #1E88E5;
@@ -94,7 +101,8 @@ footer {
   color: white;
   text-align: center;
   padding: 16px;
-  width: 700px;
+  width: 90%;
+  max-width: 700px;
   height: 180px;
   margin: 40px auto;
   border-radius: 12px;
