@@ -21,7 +21,16 @@
   <body>
     <header>
       <h2 class="logo">TubigKo</h2>
-      <nav>
+      <!-- Menu button: only visible on phones -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <i class="ti ti-menu-2"></i>
+      </button>
+      <nav id="main-nav">
         <a href="index.html">Home</a>
         <a href="order.html">Order</a>
         <a href="raffle.html">Raffle</a>
@@ -71,7 +80,19 @@
               <input type="checkbox" id="container" />
               I need a new container (first time, ₱150)
             </label>
-            <!-- keep your Preferred time select and Notes textarea as they are -->
+            <label for="time">Preferred time</label>
+            <select id="time">
+              <option>Morning</option>
+              <option>Afternoon</option>
+              <option>Any time</option>
+            </select>
+
+            <label for="notes">Notes (optional)</label>
+            <textarea
+              id="notes"
+              rows="3"
+              placeholder="Any special instructions?"
+            ></textarea>
             <div class="total-box">
               <p>Estimated total: <strong id="total">₱0</strong></p>
               <p class="small" id="total-breakdown"></p>
@@ -135,6 +156,7 @@
       <p>"You can live without love but not without water."</p>
       <p>TubigKo Pure Water</p>
     </footer>
+    <script src="js/menu.js"></script>
     <script src="js/order.js"></script>
   </body>
 </html>

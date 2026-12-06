@@ -115,6 +115,61 @@ footer p {
   margin: 4px 0;
 }
 
+/* ---------- Mobile menu button (hidden on desktop) ---------- */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: 0;
+  font-size: 28px;
+  color: #0D2B6B;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+/* ---------- Phone and small tablet layout ---------- */
+@media (max-width: 768px) {
+  /* Header row: logo on the left, Order Now and menu button on the right */
+  .logo {
+    order: 1;
+    margin-right: auto;
+  }
+  .header-order-btn {
+    order: 2;
+  }
+  .menu-toggle {
+    order: 3;
+    display: block;
+  }
+
+  /* Nav drops below the header row and stays hidden until opened */
+  nav {
+    order: 4;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    margin-top: 10px;
+    border-top: 1px solid #E3F1FC;
+  }
+  nav.open {
+    display: flex;
+  }
+  nav a {
+    margin: 0;
+    padding: 12px 4px;
+    border-bottom: 1px solid #F4FAFF;
+  }
+
+  /* Fixed backgrounds are choppy on phones */
+  body {
+    background-attachment: scroll;
+  }
+
+  /* Let the footer grow if the text wraps */
+  footer {
+    height: auto;
+    min-height: 140px;
+  }
+}
 
 
 

@@ -21,7 +21,16 @@
   <body>
     <header>
       <h2 class="logo">TubigKo</h2>
-      <nav>
+      <!-- Menu button: only visible on phones -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <i class="ti ti-menu-2"></i>
+      </button>
+      <nav id="main-nav">
         <a href="index.html">Home</a>
         <a href="order.html">Order</a>
         <a href="raffle.html">Raffle</a>
@@ -30,7 +39,6 @@
       </nav>
       <a href="order.html" class="button red header-order-btn">Order Now</a>
     </header>
-
     <section id="home" class="hero">
       <div class="hero-inner">
         <div class="hero-text">
@@ -40,7 +48,7 @@
             Bukidnon.
           </p>
           <a href="order.html" class="button red">Order Now</a>
-          <a href="contact.html" class="button">Call Us</a>
+          <a href="tel:+639921234567" class="button">Call Us</a>
           <p class="small">Open every day, 7 AM to 5 PM</p>
         </div>
         <div class="hero-icon">
@@ -108,5 +116,6 @@
       <p>"You can live without love but not without water."</p>
       <p>TubigKo Pure Water</p>
     </footer>
+    <script src="js/menu.js"></script>
   </body>
 </html>

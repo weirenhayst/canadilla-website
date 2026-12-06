@@ -167,3 +167,25 @@
   font-weight: 600;
   color: #0D2B6B;
 }
+/* Phone layout */
+@media (max-width: 600px) {
+  .hero {
+    padding: 40px 16px;
+  }
+  .hero h1 {
+    font-size: 28px;
+  }
+  .hero-icon {
+    height: 200px;
+  }
+  .box {
+    width: 100%;
+  }
+  .testimonial-cards {
+    grid-template-columns: 1fr;
+  }
+  .news-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

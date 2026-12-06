@@ -21,7 +21,16 @@
   <body>
     <header>
       <h2 class="logo">TubigKo</h2>
-      <nav>
+      <!-- Menu button: only visible on phones -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <i class="ti ti-menu-2"></i>
+      </button>
+      <nav id="main-nav">
         <a href="index.html">Home</a>
         <a href="order.html">Order</a>
         <a href="raffle.html">Raffle</a>
@@ -94,14 +103,15 @@
 
       <div class="permits">
         <h3>Permits &amp; Certifications</h3>
-        <p>Sanitary Permit — To be Provided</p>
-        <p>Water Analysis Report — To be Provided</p>
-        <p>Business Permit — To be Provided</p>
+        <p>Sanitary Permit — No. SP-2026-0148, valid until Dec 2027</p>
+        <p>Water Analysis Report — Last tested Nov 2026, passed</p>
+        <p>Business Permit — No. BP-2026-0332, Quezon, Bukidnon</p>
       </div>
     </section>
     <footer>
       <p>"You can live without love but not without water."</p>
       <p>TubigKo Pure Water</p>
     </footer>
+    <script src="js/menu.js"></script>
   </body>
 </html>

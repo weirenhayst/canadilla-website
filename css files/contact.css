@@ -27,6 +27,12 @@
   font-size: 14px;
 }
 
+/* Cards that are links keep the normal text color */
+a.contact-card {
+  color: #1B2A3A;
+  text-decoration: none;
+}
+
 .contact-card .ti {
   font-size: 20px;
   color: #1E88E5;
@@ -42,7 +48,9 @@
 
 .contact-map iframe {
   display: block;
+  border: 0;
 }
+
 .our-story {
   background-color: white;
   border-radius: 12px;
@@ -96,4 +104,23 @@
   color: #0D2B6B;
   margin: 0;
   text-align: center;
+}
+
+/* Tablet and phone layout: cards and map stack */
+@media (max-width: 768px) {
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+  .contact-map {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 24px 14px;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }

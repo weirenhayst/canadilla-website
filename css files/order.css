@@ -197,3 +197,26 @@ form .button {
   gap: 8px;
   margin: 10px 0;
 }
+/* Keep the checkbox small and next to its text */
+.check-row input {
+  width: auto;
+  margin: 0;
+}
+/* Tablet and phone layout: form and info boxes stack in one column */
+@media (max-width: 768px) {
+  .order-inner {
+    grid-template-columns: 1fr;
+  }
+  .order-form {
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 24px 14px;
+  }
+  form {
+    padding: 14px;
+  }
+}

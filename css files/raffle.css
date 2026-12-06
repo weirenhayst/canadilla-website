@@ -97,3 +97,17 @@
 .winners .small {
   margin-top: 8px;
 }
+
+/* Phone layout */
+@media (max-width: 600px) {
+  .section {
+    padding: 24px 14px;
+  }
+  .prize-cards {
+    grid-template-columns: 1fr;
+  }
+  .winner-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+}

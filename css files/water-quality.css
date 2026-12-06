@@ -80,3 +80,25 @@
   margin: 0 0 6px;
   font-size: 14px;
 }
+/* Phone layout: photo on top, text below, for every step */
+@media (max-width: 600px) {
+  .section {
+    padding: 24px 14px;
+  }
+  .timeline-row,
+  .timeline-row.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+  .timeline-row.reverse .timeline-text {
+    text-align: center;
+  }
+  .timeline-photo {
+    width: 120px;
+    height: 120px;
+  }
+  .timeline-text {
+    width: 100%;
+    border-radius: 20px;
+  }
+}

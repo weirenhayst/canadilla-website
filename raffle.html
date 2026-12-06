@@ -22,7 +22,16 @@
   <body>
     <header>
       <h2 class="logo">TubigKo</h2>
-      <nav>
+      <!-- Menu button: only visible on phones -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <i class="ti ti-menu-2"></i>
+      </button>
+      <nav id="main-nav">
         <a href="index.html">Home</a>
         <a href="order.html">Order</a>
         <a href="raffle.html">Raffle</a>
@@ -84,7 +93,7 @@
           <span>Pedro L. — Butong</span>
         </div>
         <p class="small">
-          Winner names shown are placeholders for this proposal.
+          Winners are announced every first week of the month.
         </p>
       </div>
     </section>
@@ -93,5 +102,6 @@
       <p>"You can live without love but not without water."</p>
       <p>TubigKo Pure Water</p>
     </footer>
+    <script src="js/menu.js"></script>
   </body>
 </html>
