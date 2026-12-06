@@ -3,7 +3,13 @@
   margin: 0 auto;
   padding: 40px 20px;
 }
+.section > h2 {
+  color: white;
+}
 
+.section > p {
+  color: white;
+}
 .timeline {
   display: flex;
   flex-direction: column;
@@ -22,8 +28,8 @@
 }
 
 .timeline-photo {
-  width: 70px;
-  height: 70px;
+  width: 190px;
+  height: 120px;
   border-radius: 50%;
   overflow: hidden;
   flex-shrink: 0;

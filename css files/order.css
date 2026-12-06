@@ -8,9 +8,13 @@
   display: grid;
   grid-template-columns: 1.3fr 1fr;
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
 }
-
+.order-form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
 .order-side {
   display: flex;
   flex-direction: column;
@@ -69,6 +73,7 @@ form {
   background-color: white;
   padding: 20px;
   border-radius: 12px;
+  flex: 1;
 }
 
 label {
@@ -77,15 +82,71 @@ label {
   margin-top: 12px;
 }
 
-input, select {
+input, select, textarea {
   width: 100%;
   padding: 10px;
   margin-top: 4px;
   border: 1px solid #1E88E5;
   border-radius: 8px;
   font-size: 16px;
+  font-family: inherit;
 }
 
 form .button {
   margin-top: 20px;
+}
+.delivery-info {
+  background-color: #0D2B6B;  
+  border: 1px solid #0D2B6B;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.delivery-info h3 {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+
+.delivery-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 6px 0;
+  border-bottom: 1px solid #F4FAFF;
+}
+
+.delivery-info .small {
+  margin-top: 8px;
+}
+.delivery-row {
+  color: white;
+}
+
+.delivery-info .small {
+  color: white;
+}
+.price-list {
+  background-color: #0D2B6B;
+  border: 1px solid #0D2B6B;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.price-list h3 {
+  font-size: 15px;
+  margin: 0 0 10px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 6px 0;
+  border-bottom: 1px solid #F4FAFF;
+}
+.price-row {
+  color: white;
+}
+.price-row:last-child {
+  border-bottom: none;
 }
