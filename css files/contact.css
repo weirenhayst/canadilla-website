@@ -82,29 +82,35 @@ a.contact-card {
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
 }
-
 .gallery-tile {
-  background-color: #E3F1FC;
-  border-radius: 10px;
-  aspect-ratio: 1;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-}
-
-.gallery-tile .ti {
-  font-size: 26px;
-  color: #1E88E5;
-}
-
-.gallery-tile p {
-  font-size: 11px;
-  color: #0D2B6B;
   margin: 0;
+  position: relative;
+  aspect-ratio: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #E3F1FC;
+}
+
+.gallery-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Caption sits on a dark strip at the bottom of the photo */
+.gallery-tile figcaption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 6px;
+  background-color: rgba(13, 43, 107, 0.75);
+  color: white;
+  font-size: 12px;
   text-align: center;
 }
+
 
 /* Tablet and phone layout: cards and map stack */
 @media (max-width: 768px) {
