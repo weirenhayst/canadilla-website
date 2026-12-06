@@ -95,7 +95,7 @@ nav a:hover {
 }
 
 footer {
-  background-image: linear-gradient(rgba(13, 43, 107, 0.75), rgba(13, 43, 107, 0.75)), url("../pictures/droplets-bg.jpg");
+  background-image: linear-gradient(rgba(13, 43, 107, 0.75), rgba(13, 43, 107, 0.75)), url("../pictures/footer-bg.jpg");
   background-size: cover;
   background-position: center;
   color: white;

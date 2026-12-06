@@ -36,38 +36,48 @@
         <div class="order-form">
           <h2>Request a Delivery</h2>
           <p>Fill in the form and tell us where to bring your water.</p>
-
-          <form>
+          <form id="order-form">
             <label for="name">Name</label>
-            <input type="text" id="name" placeholder="Your name" />
+            <input type="text" id="name" placeholder="Your name" required />
 
             <label for="phone">Phone number</label>
-            <input type="tel" id="phone" placeholder="09XX XXX XXXX" />
+            <input
+              type="tel"
+              id="phone"
+              placeholder="09XX XXX XXXX"
+              pattern="09[0-9]{9}"
+              title="11 digits, starting with 09"
+              required
+            />
 
             <label for="address">Address or landmark</label>
             <input
               type="text"
               id="address"
               placeholder="House, street, or nearby landmark"
+              required
             />
 
             <label for="gallons">Number of gallons</label>
-            <input type="number" id="gallons" value="5" min="1" />
-
-            <label for="time">Preferred time</label>
-            <select id="time">
-              <option>Morning</option>
-              <option>Afternoon</option>
-              <option>Any time</option>
+            <input type="number" id="gallons" value="5" min="1" required />
+            <label for="area">Delivery area</label>
+            <select id="area" required>
+              <option value="0">Quezon proper (free, min. 5 gal)</option>
+              <option value="30">Butong (₱30/trip)</option>
+              <option value="30">Dologon / Busco (₱30/trip)</option>
             </select>
-            <label for="notes">Notes (optional)</label>
-            <textarea
-              id="notes"
-              rows="3"
-              placeholder="Any special instructions? "
-            ></textarea>
 
+            <label class="check-row">
+              <input type="checkbox" id="container" />
+              I need a new container (first time, ₱150)
+            </label>
+            <!-- keep your Preferred time select and Notes textarea as they are -->
+            <div class="total-box">
+              <p>Estimated total: <strong id="total">₱0</strong></p>
+              <p class="small" id="total-breakdown"></p>
+            </div>
             <button type="submit" class="button red">Send Request</button>
+            <p id="form-message" class="form-message"></p>
           </form>
         </div>
 
@@ -125,5 +135,6 @@
       <p>"You can live without love but not without water."</p>
       <p>TubigKo Pure Water</p>
     </footer>
+    <script src="js/order.js"></script>
   </body>
 </html>

@@ -150,3 +150,50 @@ form .button {
 .price-row:last-child {
   border-bottom: none;
 }
+/* Message shown under the order form after submitting */
+.form-message {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* Hide the box while there is no message */
+.form-message:empty {
+  display: none;
+}
+
+.form-message.success {
+  background-color: #E3F2FD;
+  color: #0D2B6B;
+}
+
+.form-message.error {
+  background-color: #FDECEA;
+  color: #D32F2F;
+}
+/* Total to pay box */
+.total-box {
+  margin: 14px 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  background-color: #F4FAFF;
+  border: 2px solid #1E88E5;
+}
+
+.total-box p {
+  margin: 4px 0;
+}
+
+.total-box strong {
+  font-size: 22px;
+  color: #0D2B6B;
+}
+
+/* Checkbox label sits in one row */
+.check-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 0;
+}
