@@ -1,10 +1,99 @@
-.raffle {
-  background-color: #FFC93C;
+.section {
+  max-width: 700px;
+  margin: 0 auto;
   padding: 40px 20px;
+}
+.section > h2,
+.section > p {
+  color: white;
+}
+.how-it-works {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.how-step {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px 10px;
   text-align: center;
 }
 
-.raffle ul {
-  list-style: none;
-  padding: 0;
+.step-number {
+  background-color: #1E88E5;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin: 0 auto 8px;
+}
+
+.prizes-banner {
+  background-color: #FFC93C;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.prize-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.prize-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 14px 8px;
+}
+
+.prize-card .ti {
+  font-size: 26px;
+  color: #1E88E5;
+}
+
+.prize-card p {
+  font-size: 13px;
+  margin: 6px 0 0;
+  color: #0D2B6B;
+}
+
+.winners {
+  background-color: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 24px;
+}
+
+.winners h3 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+.winners .ti {
+  color: #FFC93C;
+  margin-right: 6px;
+}
+.winner-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #F4FAFF;
+}
+
+.winner-row:last-of-type {
+  border-bottom: none;
+}
+
+.winners .small {
+  margin-top: 8px;
 }
