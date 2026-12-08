@@ -1,3 +1,6 @@
+/* ---------- HOME PAGE ---------- */
+
+/* Hero: the big top section */
 .hero {
   padding: 80px 20px;
   color: white;
@@ -17,6 +20,7 @@
   background-color: white;
   color: #0D2B6B;
 }
+/* Hero layout: text on the left, picture on the right */
 .hero-inner {
   max-width: 900px;
   margin: 0 auto;
@@ -47,6 +51,7 @@
   display: block;
 }
 
+/* Trust bar: three white boxes */
 .why {
   display: flex;
   flex-wrap: wrap;
@@ -77,6 +82,7 @@
   margin: 4px 0 0 0;
 }
 
+/* Tablet: hero stacks into one column */
 @media (max-width: 768px) {
   .hero-inner {
     grid-template-columns: 1fr;
@@ -91,6 +97,7 @@
     font-size: 32px;
   }
 }
+/* Testimonials: 3 cards in a row */
 .testimonials {
   max-width: 900px;
   margin: 0 auto;
@@ -133,6 +140,7 @@
   color: #4A5D70;
 }
 
+/* News list */
 .news {
   max-width: 700px;
   margin: 0 auto;

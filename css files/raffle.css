@@ -1,3 +1,6 @@
+/* ---------- RAFFLE PAGE ---------- */
+
+/* Page container: centered and narrow */
 .section {
   max-width: 700px;
   margin: 0 auto;
@@ -7,6 +10,7 @@
 .section > p {
   color: white;
 }
+/* How it works: 3 steps in a row */
 .how-it-works {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -34,6 +38,7 @@
   margin: 0 auto 8px;
 }
 
+/* Yellow prizes banner */
 .prizes-banner {
   background-color: #FFC93C;
   border-radius: 12px;
@@ -66,6 +71,7 @@
   color: #0D2B6B;
 }
 
+/* Past winners list */
 .winners {
   background-color: white;
   border-radius: 12px;

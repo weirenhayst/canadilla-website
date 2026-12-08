@@ -1,9 +1,13 @@
+/* ---------- CONTACT PAGE ---------- */
+
+/* Page container: centered */
 .section {
   max-width: 900px;
   margin: 0 auto;
   padding: 40px 20px;
 }
 
+/* Two columns: contact cards and map */
 .contact-inner {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -17,6 +21,7 @@
   gap: 10px;
 }
 
+/* White contact card */
 .contact-card {
   background-color: white;
   border-radius: 10px;
@@ -39,6 +44,7 @@ a.contact-card {
   flex-shrink: 0;
 }
 
+/* Map box */
 .contact-map {
   background-color: #0D2B6B;
   border-radius: 10px;
@@ -51,6 +57,7 @@ a.contact-card {
   border: 0;
 }
 
+/* Our story box */
 .our-story {
   background-color: white;
   border-radius: 12px;
@@ -68,6 +75,7 @@ a.contact-card {
   margin: 0;
 }
 
+/* Photo gallery */
 .gallery {
   margin-top: 24px;
 }
@@ -77,11 +85,13 @@ a.contact-card {
   margin: 0 0 12px;
 }
 
+/* Gallery grid: 4 photos in a row */
 .gallery-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 10px;
 }
+/* One square photo tile */
 .gallery-tile {
   margin: 0;
   position: relative;

@@ -1,3 +1,6 @@
+/* ---------- WATER QUALITY PAGE ---------- */
+
+/* Page container: centered and narrow */
 .section {
   max-width: 700px;
   margin: 0 auto;
@@ -10,6 +13,7 @@
 .section > p {
   color: white;
 }
+/* The 4 purification steps, stacked from top to bottom */
 .timeline {
   display: flex;
   flex-direction: column;
@@ -17,16 +21,19 @@
   margin-top: 30px;
 }
 
+/* One step: round photo and text box side by side */
 .timeline-row {
   display: flex;
   align-items: center;
   gap: 16px;
 }
 
+/* 'reverse' puts the photo on the right side */
 .timeline-row.reverse {
   flex-direction: row-reverse;
 }
 
+/* Round photo */
 .timeline-photo {
   width: 140px;
   height: 140px;
@@ -42,6 +49,7 @@
   display: block;
 }
 
+/* White text box next to the photo */
 .timeline-text {
   background-color: white;
   border-radius: 30px;
@@ -63,6 +71,7 @@
   font-size: 14px;
 }
 
+/* Permits box */
 .permits {
   background-color: #0D2B6B;
   color: white;

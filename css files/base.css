@@ -8,10 +8,12 @@
 ---------------------------------------------------- */
 
 
+/* Reset: padding and border count inside an element's width */
 * {
   box-sizing: border-box;
 }
 
+/* Whole page: font, text color, and the water background picture */
 body {
   margin: 0;
   font-family: "Open Sans", Arial, sans-serif;
@@ -24,6 +26,7 @@ body {
   background-attachment: fixed;
 }
 
+/* Headings: Poppins font, aqua blue */
 h1, h2, h3 {
   font-family: "Poppins", Arial, sans-serif;
   color: #1E88E5;
@@ -41,6 +44,7 @@ header {
   top: 0;
   z-index: 100;
 }
+/* Small Order Now button in the header */
 .header-order-btn {
   padding: 8px 18px;
   font-size: 14px;
@@ -51,6 +55,7 @@ header {
   color: #1E88E5;
 }
 
+/* Navigation links */
 nav a {
   color: #0D2B6B;
   text-decoration: none;
@@ -89,11 +94,13 @@ nav a:hover {
 
 
 
+/* Small gray text */
 .small {
   font-size: 14px;
   color: #4A5D70;
 }
 
+/* Footer: dark blue box over a background picture */
 footer {
   background-image: linear-gradient(rgba(13, 43, 107, 0.75), rgba(13, 43, 107, 0.75)), url("../pictures/footer-bg.jpg");
   background-size: cover;

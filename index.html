@@ -5,20 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>TubigKo Pure Water</title>
 
+    <!-- Fonts: Poppins for headings, Open Sans for body text -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@700&display=swap"
       rel="stylesheet"
     />
+    <!-- Icons (the small pictures like the phone and droplet) -->
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css"
     />
+    <!-- Our CSS: base.css is shared by all pages, the other file is only for this page -->
     <link rel="stylesheet" href="css files/base.css" />
     <link rel="stylesheet" href="css files/home.css" />
   </head>
   <body>
+    <!-- ===== HEADER: logo, menu, and Order Now button ===== -->
     <header>
       <h2 class="logo">TubigKo</h2>
       <!-- Menu button: only visible on phones -->
@@ -30,6 +34,7 @@
       >
         <i class="ti ti-menu-2"></i>
       </button>
+      <!-- Links to all 5 pages -->
       <nav id="main-nav">
         <a href="index.html">Home</a>
         <a href="order.html">Order</a>
@@ -39,6 +44,7 @@
       </nav>
       <a href="order.html" class="button red header-order-btn">Order Now</a>
     </header>
+    <!-- ===== HERO: main headline with Order and Call buttons ===== -->
     <section id="home" class="hero">
       <div class="hero-inner">
         <div class="hero-text">
@@ -48,6 +54,7 @@
             Bukidnon.
           </p>
           <a href="order.html" class="button red">Order Now</a>
+          <!-- tel: lets phone users tap to call -->
           <a href="tel:+639921234567" class="button">Call Us</a>
           <p class="small">Open every day, 7 AM to 5 PM</p>
         </div>
@@ -57,6 +64,7 @@
       </div>
     </section>
 
+    <!-- ===== TRUST BAR: Clean Water, Quality Service, Trusted Service ===== -->
     <section class="why">
       <div class="box">
         <i class="ti ti-droplet"></i>
@@ -74,6 +82,7 @@
         <p>Mapagkakatiwalaang Serbisyo</p>
       </div>
     </section>
+    <!-- ===== TESTIMONIALS: what customers say ===== -->
     <section class="testimonials">
       <h2>What Our Customers Say</h2>
       <div class="testimonial-cards">
@@ -95,6 +104,7 @@
       </div>
     </section>
 
+    <!-- ===== NEWS: latest updates ===== -->
     <section class="news">
       <h2>Latest News &amp; Updates</h2>
       <div class="news-list">
@@ -112,10 +122,12 @@
         </div>
       </div>
     </section>
+    <!-- ===== FOOTER: our tagline ===== -->
     <footer>
       <p>"You can live without love but not without water."</p>
       <p>TubigKo Pure Water</p>
     </footer>
+    <!-- JavaScript: makes the phone menu open and close -->
     <script src="js/menu.js"></script>
   </body>
 </html>

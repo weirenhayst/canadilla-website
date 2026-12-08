@@ -1,9 +1,13 @@
+/* ---------- ORDER PAGE ---------- */
+
+/* Page container: centered and not too wide */
 .section {
   max-width: 900px;
   margin: 0 auto;
   padding: 40px 20px;
 }
 
+/* Two columns: form on the left, info boxes on the right */
 .order-inner {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -21,6 +25,7 @@
   gap: 12px;
 }
 
+/* Navy 'Why order with us' box */
 .order-info {
   background-color: #0D2B6B;
   border-radius: 12px;
@@ -47,6 +52,7 @@
   margin-right: 6px;
 }
 
+/* Yellow raffle box */
 .raffle-promo {
   background-color: #FFC93C;
   border-radius: 12px;
@@ -69,6 +75,7 @@
   margin-top: 4px;
 }
 
+/* The white form box */
 form {
   background-color: white;
   padding: 20px;
@@ -76,12 +83,14 @@ form {
   flex: 1;
 }
 
+/* Field labels */
 label {
   display: block;
   font-weight: bold;
   margin-top: 12px;
 }
 
+/* All form fields look the same */
 input, select, textarea {
   width: 100%;
   padding: 10px;
@@ -95,6 +104,7 @@ input, select, textarea {
 form .button {
   margin-top: 20px;
 }
+/* Delivery areas box */
 .delivery-info {
   background-color: #0D2B6B;  
   border: 1px solid #0D2B6B;
@@ -125,6 +135,7 @@ form .button {
 .delivery-info .small {
   color: white;
 }
+/* Price list box */
 .price-list {
   background-color: #0D2B6B;
   border: 1px solid #0D2B6B;
